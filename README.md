@@ -1,5 +1,7 @@
 # Blue Signal
 
+> **This is the first prototype, made in Unreal Engine.** Blue Signal is now being built in Unity. This repository stays here for reference. [Where the game stands today](https://github.com/KING-UPE/KING-UPE/blob/main/docs/blue-signal.md).
+
 A story-driven factory-building game made in **Unreal Engine 5.8**.
 
 Ishani, an engineer, crash-lands on an ocean planet she calls **Blue**. To reach her 10-year-old daughter
